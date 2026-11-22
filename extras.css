@@ -1,0 +1,704 @@
+/* ==========================================================
+   Nails by Amanda – Ergänzungen (Nov. 2026)
+   Terminanfrage, Ablauf, FAQ, Karte, Footer, Rechtliches.
+   style.css bleibt unverändert; hier nur Neues im gleichen Stil.
+   ========================================================== */
+
+:root {
+    --x-gold: #6b5c50;
+    --x-gold-dark: #574a40;
+    --x-ink: #302a27;
+    --x-soft: #685d56;
+    --x-line: rgba(111, 85, 64, 0.14);
+}
+
+/* ---------- Navigation: Termin-Link ---------- */
+
+.main-nav a.nav-termin,
+.nav-dropdown-menu a.nav-termin {
+    color: #ffffff;
+    background: var(--x-gold);
+    border-color: transparent;
+}
+
+.main-nav a.nav-termin:hover,
+.main-nav a.nav-termin:focus-visible,
+.nav-dropdown-menu a.nav-termin:hover,
+.nav-dropdown-menu a.nav-termin:focus-visible {
+    color: #ffffff;
+    background: var(--x-gold-dark);
+}
+
+/* ---------- Gemeinsame Bausteine ---------- */
+
+.x-label {
+    margin: 0 0 1rem;
+    color: #6b5c50;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.x-title {
+    margin: 0;
+    color: var(--x-ink);
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    font-weight: 300;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+.x-intro {
+    max-width: 620px;
+    margin: 1.25rem 0 0;
+    color: var(--x-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.x-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 52px;
+    padding: 0.9rem 1.5rem;
+    color: #ffffff;
+    background: var(--x-gold);
+    border: 1px solid transparent;
+    border-radius: 999px;
+    box-shadow: 0 11px 28px rgba(60, 50, 43, 0.2);
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.x-button:hover,
+.x-button:focus-visible {
+    background: var(--x-gold-dark);
+    box-shadow: 0 15px 34px rgba(60, 50, 43, 0.25);
+    transform: translateY(-2px);
+}
+
+.x-button:active {
+    transform: translateY(0) scale(0.98);
+}
+
+.x-button--light {
+    color: var(--x-ink);
+    background: #ffffff;
+    border-color: var(--x-line);
+    box-shadow: 0 10px 26px rgba(54, 43, 35, 0.08);
+}
+
+.x-button--light:hover,
+.x-button--light:focus-visible {
+    color: var(--x-ink);
+    background: #fffaf4;
+}
+
+.x-button img {
+    width: 20px;
+    height: 20px;
+}
+
+:focus-visible {
+    outline: 2px solid var(--x-gold);
+    outline-offset: 3px;
+}
+
+/* ---------- Startseite: Knöpfe unter der Vorstellung ---------- */
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 2rem;
+}
+
+/* ---------- Kontakt: Terminanfrage ---------- */
+
+.termin {
+    padding: 2rem 0 6rem;
+    scroll-margin-top: 1rem;
+}
+
+.termin-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: start;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ablauf {
+    margin: 2.25rem 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: schritt;
+}
+
+.ablauf li {
+    position: relative;
+    padding: 0 0 1.5rem 3.25rem;
+    color: var(--x-soft);
+    line-height: 1.7;
+    counter-increment: schritt;
+}
+
+.ablauf li::before {
+    content: counter(schritt);
+    position: absolute;
+    top: -0.1rem;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    color: #ffffff;
+    background: var(--x-gold);
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.ablauf strong {
+    display: block;
+    color: var(--x-ink);
+    font-weight: 700;
+}
+
+.termin-whatsapp {
+    margin-top: 1rem;
+}
+
+.termin-card {
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    background: #fffdf9;
+    border: 1px solid var(--x-line);
+    border-radius: 30px;
+    box-shadow: 0 20px 55px rgba(53, 42, 34, 0.11);
+}
+
+.form {
+    display: grid;
+    gap: 1.15rem;
+}
+
+.field {
+    display: grid;
+    gap: 0.4rem;
+    min-width: 0;
+}
+
+.field label,
+.field legend,
+.more-fields summary {
+    color: var(--x-ink);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.field__opt {
+    color: #91847a;
+    font-weight: 400;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 0.75rem 1rem;
+    color: var(--x-ink);
+    background: #ffffff;
+    border: 1px solid rgba(92, 72, 57, 0.22);
+    border-radius: 14px;
+    font: inherit;
+    font-size: 16px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.field input[type="file"] {
+    padding: 0.65rem 0.8rem;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--x-gold);
+    box-shadow: 0 0 0 3px rgba(107, 92, 80, 0.18);
+    outline: none;
+}
+
+.field [aria-invalid="true"] {
+    border-color: #a3322b;
+}
+
+.field__error {
+    margin: 0;
+    color: #a3322b;
+    font-size: 0.85rem;
+    line-height: 1.45;
+}
+
+fieldset.field {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.wish {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.wish + .wish {
+    margin-top: 0.75rem;
+}
+
+.more-fields {
+    border-top: 1px solid var(--x-line);
+    border-bottom: 1px solid var(--x-line);
+}
+
+.more-fields summary {
+    padding: 1rem 0;
+    cursor: pointer;
+}
+
+.more-fields__body {
+    display: grid;
+    gap: 1.15rem;
+    padding-bottom: 1.25rem;
+}
+
+.field--hp {
+    position: absolute;
+    left: -9999px;
+}
+
+.consent {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    color: var(--x-soft);
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.consent input {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    margin-top: 0.1rem;
+    accent-color: var(--x-gold);
+}
+
+.consent a {
+    color: var(--x-gold-dark);
+}
+
+.form__errors {
+    padding: 1rem 1.25rem;
+    color: #7a241e;
+    background: #fbeceb;
+    border-radius: 14px;
+}
+
+.form__errors-h {
+    margin: 0 0 0.4rem;
+    font-weight: 700;
+}
+
+.form__errors ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.form__errors a {
+    color: inherit;
+}
+
+.form__status:empty {
+    display: none;
+}
+
+.form__status {
+    padding: 1rem 1.25rem;
+    border-radius: 14px;
+    line-height: 1.6;
+}
+
+.form__status strong {
+    display: block;
+}
+
+.form__status.is-ok {
+    color: #2f4a2a;
+    background: #edf3e8;
+}
+
+.form__status.is-error {
+    color: #7a241e;
+    background: #fbeceb;
+}
+
+.form__note {
+    margin: 0;
+    color: #91847a;
+    font-size: 0.85rem;
+    line-height: 1.55;
+}
+
+/* ---------- Kontakt: FAQ ---------- */
+
+.faq {
+    padding: 5rem 0;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.faq-inner {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.faq-list {
+    margin-top: 2rem;
+    border-top: 1px solid var(--x-line);
+}
+
+.faq-list details {
+    border-bottom: 1px solid var(--x-line);
+}
+
+.faq-list summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    color: var(--x-ink);
+    font-size: 1.05rem;
+    font-weight: 600;
+    list-style: none;
+    cursor: pointer;
+}
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-list summary::after {
+    content: "+";
+    flex: none;
+    color: var(--x-gold);
+    font-size: 1.4rem;
+    line-height: 1;
+    transition: transform 0.25s ease;
+}
+
+.faq-list details[open] summary::after {
+    transform: rotate(45deg);
+}
+
+.faq-list details p {
+    margin: 0 0 1.25rem;
+    color: var(--x-soft);
+    line-height: 1.75;
+}
+
+/* ---------- Kontakt: Karte erst nach Klick ---------- */
+
+.map-consent {
+    display: grid;
+    place-items: center;
+    gap: 1rem;
+    min-height: 320px;
+    padding: 2rem;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px dashed rgba(111, 85, 64, 0.25);
+    border-radius: 22px;
+}
+
+.map-consent p {
+    max-width: 440px;
+    margin: 0;
+    color: var(--x-soft);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.contact-modern-map iframe {
+    display: block;
+    border-radius: 22px;
+}
+
+/* ---------- Footer ---------- */
+
+.x-footer {
+    padding: 2.5rem 0 3rem;
+    color: #91847a;
+    font-size: 0.85rem;
+}
+
+.x-footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 1px solid var(--x-line);
+    padding-top: 2rem;
+}
+
+.x-footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.x-footer a {
+    color: var(--x-soft);
+    text-decoration: none;
+}
+
+.x-footer a:hover,
+.x-footer a:focus-visible {
+    color: var(--x-gold-dark);
+    text-decoration: underline;
+}
+
+/* ---------- Impressum / Datenschutz ---------- */
+
+.legal-page {
+    padding: 10rem 0 4rem;
+    color: var(--x-ink);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.legal-inner {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.legal-inner h1 {
+    margin: 0;
+    font-size: clamp(2.3rem, 5vw, 3.6rem);
+    font-weight: 300;
+    letter-spacing: -0.04em;
+}
+
+.legal-inner h2 {
+    margin: 2.5rem 0 0.75rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.legal-inner p,
+.legal-inner li {
+    color: var(--x-soft);
+    line-height: 1.8;
+}
+
+.legal-inner a {
+    color: var(--x-gold-dark);
+}
+
+.legal-note {
+    margin-top: 0.75rem;
+    color: #91847a;
+}
+
+.pending {
+    padding: 0.05rem 0.35rem;
+    color: #6b4a12;
+    background: #fbe7a8;
+    border-radius: 4px;
+}
+
+/* ---------- Tablet & Handy ---------- */
+
+@media (max-width: 860px) {
+    .termin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .legal-page {
+        padding-top: 8.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+
+    .wish {
+        grid-template-columns: 1fr;
+    }
+
+    .home-actions .x-button,
+    .termin-whatsapp {
+        width: 100%;
+    }
+
+    .x-footer .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .x-button:hover {
+        transform: none;
+    }
+}
+
+/* ---------- Logo 2026: Siegel-Schriftzug ohne Kreis oben im Header ---------- */
+.site-header .logo-image.logo-wide {
+    width: 240px;
+    max-height: none;
+}
+@media (max-width: 1200px) {
+    .site-header .logo-image.logo-wide { width: 170px; }
+}
+@media (max-width: 1100px) {
+    .site-header .logo-image.logo-wide { width: 135px; }
+}
+@media (max-width: 860px) {
+    .site-header .logo-image.logo-wide { width: 210px; }
+}
+@media (max-width: 390px) {
+    .site-header .logo-image.logo-wide { width: 180px; }
+}
+/* ---------- Galerie im Instagram-Look (neu aufgebaut 2026-11-22) ---------- */
+.insta-page {
+    max-width: 935px;
+    margin: 0 auto;
+    padding: 10rem 16px 4rem;
+}
+.insta-profile-inner {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding-bottom: 2.5rem;
+}
+.insta-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.insta-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.insta-handle-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    margin-bottom: 0.9rem;
+}
+.insta-handle {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--x-ink);
+}
+.insta-actions { display: flex; gap: 0.5rem; }
+.insta-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 1rem;
+    border-radius: 8px;
+    background: #efe6da;
+    color: var(--x-ink);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.insta-btn--primary { background: var(--x-gold-dark); color: #fff; }
+.insta-btn:hover { filter: brightness(0.95); }
+.insta-name { margin: 0 0 0.2rem; font-weight: 600; color: var(--x-ink); }
+.insta-bio { margin: 0; color: var(--x-soft); line-height: 1.55; }
+.insta-tabs {
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid rgba(92, 72, 57, 0.18);
+}
+.insta-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: -1px;
+    padding: 0.9rem 0;
+    border-top: 1px solid var(--x-ink);
+    color: var(--x-ink);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.insta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+}
+.insta-tile {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #e9dfd3;
+}
+.insta-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.insta-tile:hover img { transform: scale(1.03); }
+.insta-more { display: flex; justify-content: center; margin-top: 2rem; }
+.insta-more img { width: 20px; height: 20px; }
+@media (max-width: 860px) {
+    .insta-page { padding-top: 8rem; }
+}
+@media (max-width: 640px) {
+    .insta-page { padding-top: 7.5rem; }
+    .insta-profile-inner { grid-template-columns: 86px 1fr; gap: 1.1rem; padding-bottom: 1.5rem; }
+    .insta-avatar { width: 86px; height: 86px; }
+    .insta-handle { font-size: 1.1rem; }
+    .insta-grid { gap: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .insta-tile img { transition: none; }
+}
+
+/* ---------- Terminformular per WhatsApp ---------- */
+.form__hint {
+    margin: 0;
+    color: var(--x-soft);
+    font-size: 0.9rem;
+}
+#termin-form button[type="submit"] img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Das Hintergrundbild aus style.css gibt es nicht (404). Optisch bleibt alles gleich. */
+body { background-image: none; }

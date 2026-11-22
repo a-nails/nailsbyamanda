@@ -12,8 +12,15 @@
 
     <title>Kontakt – Nails by Amanda</title>
 
+
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extras.css">
     <script src="menu.js" defer></script>
+    <script src="extras.js" defer></script>
+    <script src="termin.js" defer></script>
+    <link rel="icon" href="Bilder/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="Bilder/favicon-512.png" type="image/png" sizes="512x512">
+    <link rel="apple-touch-icon" href="Bilder/apple-touch-icon.png">
 </head>
 
 <body>
@@ -28,9 +35,9 @@
                     aria-label="Zur Startseite"
                 >
                     <img
-                        src="Bilder/Logo_2026-06-27_ohneHintergrund.png"
+                        src="Bilder/logo-schriftzug.svg"
                         alt="Nails by Amanda"
-                        class="logo-image"
+                        class="logo-image logo-wide"
                     >
                 </a>
             </div>
@@ -38,7 +45,7 @@
             <nav class="main-nav" aria-label="Hauptnavigation">
                 <a href="index.html">Home</a>
                 <a href="galerie.html">Galerie</a>
-                <a href="angebote.html">Angebote</a>
+                <a href="angebote.html">Preisliste</a>
 
                 <a
                     href="kontakt.html"
@@ -49,6 +56,7 @@
                 </a>
 
                 <a href="ueber-mich.html">Über mich</a>
+                <a href="kontakt.html#termin" class="nav-termin">Termin</a>
             </nav>
 
             <div class="nav-dropdown">
@@ -74,7 +82,7 @@
                 >
                     <a href="index.html">Home</a>
                     <a href="galerie.html">Galerie</a>
-                    <a href="angebote.html">Angebote</a>
+                    <a href="angebote.html">Preisliste</a>
 
                     <a
                         href="kontakt.html"
@@ -85,6 +93,7 @@
                     </a>
 
                     <a href="ueber-mich.html">Über mich</a>
+                    <a href="kontakt.html#termin" class="nav-termin">Termin</a>
                 </nav>
 
             </div>
@@ -137,7 +146,7 @@
 
                 <p class="contact-modern-intro">
                     Für einen Termin oder weitere Auskünfte erreichst du mich
-                    am einfachsten über WhatsApp oder Instagram.
+                    über das Formular weiter unten, per WhatsApp oder auf Instagram.
                 </p>
 
             </div>
@@ -221,6 +230,109 @@
             </div>
         </section>
 
+        <!-- Terminanfrage (neu) -->
+        <section class="termin" id="termin">
+            <div class="container termin-grid">
+
+                <div>
+                    <p class="x-label">Termin anfragen</p>
+                    <h2 class="x-title">Wunschtermin in einer Minute.</h2>
+                    <p class="x-intro">
+                        Sag mir, was du dir wünschst und wann es dir passt.
+                        Eine Behandlung dauert etwa 1,5 bis 2 Stunden.
+                    </p>
+
+                    <ol class="ablauf">
+                        <li><strong>Formular ausfüllen</strong>Behandlung und ein bis drei Wunschtage. Dann öffnet sich WhatsApp mit deiner Nachricht.</li>
+                        <li><strong>Antwort per WhatsApp</strong>Ich melde mich im gleichen Chat mit dem genauen Termin und der Adresse.</li>
+                        <li><strong>Dein Termin im Homestudio</strong>Wir besprechen Form und Farbe, dann geht es los.</li>
+                    </ol>
+
+                    <a class="x-button x-button--light termin-whatsapp" href="https://wa.me/41782228992" target="_blank" rel="noreferrer noopener" data-wa-termin>
+                        <img src="Bilder/Whatsapp_Logo.png" alt="">
+                        Ohne Formular direkt schreiben
+                    </a>
+                </div>
+
+                <div class="termin-card">
+                    <form class="form" id="termin-form" novalidate>
+                        <div class="form__errors" data-error-summary tabindex="-1" hidden>
+                            <p class="form__errors-h">Bitte prüf diese Angaben:</p>
+                            <ul data-error-list></ul>
+                        </div>
+
+                        <div class="field">
+                            <label for="f-name">Name</label>
+                            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="f-name-err" data-error="Schreib deinen Vor- und Nachnamen.">
+                            <p class="field__error" id="f-name-err" hidden></p>
+                        </div>
+
+
+                        <div class="field">
+                            <label for="f-behandlung">Behandlung</label>
+                            <select id="f-behandlung" name="behandlung" required aria-describedby="f-behandlung-err" data-error="Wähle eine Behandlung aus der Liste.">
+                                <option value="">Bitte wählen</option>
+                                <optgroup label="Neuset"><option>Neuset Gel Natur</option><option>Neuset Gel mit Farbe</option><option>Neuset Gel mit French</option></optgroup>
+                                <optgroup label="Auffüllen"><option>Auffüllen Natur</option><option>Auffüllen mit Farbe</option><option>Auffüllen mit French</option><option>Auffüllen Fremdarbeit</option></optgroup>
+                                <optgroup label="Naturnagel"><option>Shellack</option><option>Naturnagelverstärkung</option><option>Verstärkung + Shellack</option></optgroup>
+                                <optgroup label="Füsse"><option>Füsse Gel Natur</option><option>Füsse Gel mit Farbe</option><option>Füsse Gel mit French</option></optgroup>
+                                <optgroup label="Extras"><option>Nail Art</option><option>Ablösen</option></optgroup>
+                            </select>
+                            <p class="field__error" id="f-behandlung-err" hidden></p>
+                        </div>
+
+                        <fieldset class="field">
+                            <legend>Wunschtermin</legend>
+                            <div class="wish">
+                                <div class="field">
+                                    <label for="f-d1">Tag</label>
+                                    <input id="f-d1" name="datum1" type="date" required aria-describedby="f-d1-err" data-error="Wähle einen Tag.">
+                                    <p class="field__error" id="f-d1-err" hidden></p>
+                                </div>
+                                <div class="field">
+                                    <label for="f-z1">Tageszeit</label>
+                                    <select id="f-z1" name="zeit1" required aria-describedby="f-z1-err" data-error="Wähle eine Tageszeit.">
+                                        <option value="">Bitte wählen</option><option>Vormittag</option><option>Mittag</option><option>Nachmittag</option><option>Abend</option>
+                                    </select>
+                                    <p class="field__error" id="f-z1-err" hidden></p>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <details class="more-fields">
+                            <summary>Mehr Angaben <span class="field__opt">freiwillig</span></summary>
+                            <div class="more-fields__body">
+                                <fieldset class="field">
+                                    <legend>Weitere Wunschtermine</legend>
+                                    <div class="wish">
+                                        <div class="field"><label for="f-d2">Tag 2</label><input id="f-d2" name="datum2" type="date"></div>
+                                        <div class="field"><label for="f-z2">Tageszeit 2</label><select id="f-z2" name="zeit2" aria-describedby="f-z2-err" data-error="Wähle die Tageszeit für diesen Tag."><option value="">Bitte wählen</option><option>Vormittag</option><option>Mittag</option><option>Nachmittag</option><option>Abend</option></select><p class="field__error" id="f-z2-err" hidden></p></div>
+                                    </div>
+                                    <div class="wish">
+                                        <div class="field"><label for="f-d3">Tag 3</label><input id="f-d3" name="datum3" type="date"></div>
+                                        <div class="field"><label for="f-z3">Tageszeit 3</label><select id="f-z3" name="zeit3" aria-describedby="f-z3-err" data-error="Wähle die Tageszeit für diesen Tag."><option value="">Bitte wählen</option><option>Vormittag</option><option>Mittag</option><option>Nachmittag</option><option>Abend</option></select><p class="field__error" id="f-z3-err" hidden></p></div>
+                                    </div>
+                                </fieldset>
+                                <div class="field">
+                                    <label for="f-nachricht">Nachricht <span class="field__opt">z. B. Länge, Form, Farbwunsch</span></label>
+                                    <textarea id="f-nachricht" name="nachricht" maxlength="1000" rows="3"></textarea>
+                                </div>
+                                <p class="form__hint">Ein Inspirationsbild kannst du im WhatsApp-Chat gleich mitschicken.</p>
+                            </div>
+                        </details>
+
+
+
+                        <div class="form__status" data-form-status role="status" aria-live="polite"></div>
+
+                        <button class="x-button" type="submit"><img src="Bilder/Whatsapp_Logo.png" alt="">Per WhatsApp senden</button>
+                        <p class="form__note">WhatsApp öffnet sich mit deiner fertigen Nachricht, du tippst nur noch auf Senden. Auf dieser Website wird nichts gespeichert (<a href="datenschutz.html">Datenschutz</a>). Unverbindlich: Der Termin gilt erst, wenn ich ihn dir bestätigt habe.</p>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
         <section class="contact-modern-information">
             <div class="container contact-modern-information-grid">
 
@@ -296,16 +408,10 @@
                          </div>
 
                     <div class="contact-modern-map">
-                        <iframe
-    src="https://www.google.com/maps?q=Nails%20by%20Amanda%2C%209469%20Haag%20SG&z=10&output=embed"
-    width="100%"
-    height="400"
-    style="border: 0;"
-    allowfullscreen
-    loading="lazy"
-    referrerpolicy="strict-origin-when-cross-origin"
-    title="Standort von Nails by Amanda in Haag"
-></iframe>
+                        <div class="map-consent">
+                            <p>Die Karte wird von Google Maps geladen. Dabei werden Daten an Google übermittelt.</p>
+                            <button class="x-button x-button--light" type="button" data-map-load="https://www.google.com/maps?q=Nails%20by%20Amanda%2C%209469%20Haag%20SG&amp;z=10&amp;output=embed">Karte anzeigen</button>
+                        </div>
                     </div>
 
                     </div>
@@ -315,7 +421,46 @@
             </div>
         </section>
 
+        <!-- Häufige Fragen (neu) -->
+        <section class="faq">
+            <div class="container faq-inner">
+                <p class="x-label">Gut zu wissen</p>
+                <h2 class="x-title">Häufige Fragen</h2>
+
+                <div class="faq-list">
+                    <details>
+                        <summary>Wie lange dauert eine Behandlung ungefähr?</summary>
+                        <p>Rechne mit etwa 1,5 bis 2 Stunden, je nach Behandlung und Design.</p>
+                    </details>
+                    <details>
+                        <summary>Wo befindet sich dein Studio?</summary>
+                        <p>In Haag SG, 2 Minuten ab der Autobahnausfahrt. Die genaue Adresse bekommst du aus Privatsphäregründen mit der Terminbestätigung.</p>
+                    </details>
+                    <details>
+                        <summary>Wie gehst du mit Fremdarbeit um?</summary>
+                        <p>Fremdarbeit fülle ich gegen einen Aufpreis von 5 CHF auf, wenn die Vorarbeit qualitativ gut ist. Andernfalls muss die bestehende Modellage entfernt und neu aufgebaut werden.</p>
+                    </details>
+                    <details>
+                        <summary>Bietest du auch Pediküre an?</summary>
+                        <p>An den Füssen biete ich ausschliesslich Gel und Shellack an. Hornhautentfernung, Fussbad oder Nagelhautpflege gehören nicht dazu.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
     </main>
+
+
+    <footer class="x-footer">
+        <div class="container">
+            <span>© 2026 Nails by Amanda · Nageldesign im Homestudio in Haag SG</span>
+            <nav aria-label="Rechtliches">
+                <a href="kontakt.html#termin">Termin anfragen</a>
+                <a href="impressum.html">Impressum</a>
+                <a href="datenschutz.html">Datenschutz</a>
+            </nav>
+        </div>
+    </footer>
 
 </body>
 

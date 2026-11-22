@@ -11,13 +11,46 @@
 
     <meta
         name="description"
-        content="Nails by Amanda – persönliches Naildesign im Homestudio in Haag."
+        content="Nails by Amanda: persönliches Naildesign im Homestudio in Haag SG. Gel, French, Shellack und Nail Art. Neuset ab 70 CHF, Termin online anfragen."
     >
 
-    <title>Nails by Amanda</title>
+    <title>Nails by Amanda – Nageldesign im Homestudio in Haag SG</title>
+
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extras.css">
     <script src="menu.js" defer></script>
+    <script src="extras.js" defer></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "NailSalon",
+        "name": "Nails by Amanda",
+        "url": "https://nailsbyamanda.ch/",
+        "image": "https://nailsbyamanda.ch/Bilder/Amanda_Homestudio.JPG",
+        "logo": "https://nailsbyamanda.ch/Bilder/logo-siegel-1080.png",
+        "description": "Persönliches Naildesign im Homestudio in Haag SG: Gelmodellage, Auffüllen, Shellack, Füsse und Nail Art.",
+        "telephone": "+41782228992",
+        "priceRange": "CHF 40–75",
+        "address": { "@type": "PostalAddress", "postalCode": "9469", "addressLocality": "Haag", "addressRegion": "SG", "addressCountry": "CH" },
+        "sameAs": ["https://www.instagram.com/nailsbyamanda.ch/"],
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Preisliste",
+            "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Neuset Gel Natur" }, "price": "70", "priceCurrency": "CHF" },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Neuset Gel mit Farbe" }, "price": "75", "priceCurrency": "CHF" },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Neuset Gel mit French" }, "price": "75", "priceCurrency": "CHF" },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auffüllen Natur" }, "price": "65", "priceCurrency": "CHF" },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Shellack" }, "price": "50", "priceCurrency": "CHF" },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Füsse Gel Natur" }, "price": "40", "priceCurrency": "CHF" }
+            ]
+        }
+    }
+    </script>
+    <link rel="icon" href="Bilder/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="Bilder/favicon-512.png" type="image/png" sizes="512x512">
+    <link rel="apple-touch-icon" href="Bilder/apple-touch-icon.png">
 </head>
 
 <body class="home-page">
@@ -33,9 +66,9 @@
                     aria-current="page"
                 >
                     <img
-                        src="Bilder/Logo_2026-06-27_ohneHintergrund.png"
+                        src="Bilder/logo-schriftzug.svg"
                         alt="Nails by Amanda"
-                        class="logo-image"
+                        class="logo-image logo-wide"
                     >
                 </a>
             </div>
@@ -45,9 +78,10 @@
                 aria-label="Hauptnavigation"
             >
                 <a href="galerie.html">Galerie</a>
-                <a href="angebote.html">Angebote</a>
+                <a href="angebote.html">Preisliste</a>
                 <a href="kontakt.html">Kontakt</a>
                 <a href="ueber-mich.html">Über mich</a>
+                <a href="kontakt.html#termin" class="nav-termin">Termin</a>
             </nav>
 
             <div class="nav-dropdown">
@@ -75,9 +109,10 @@
                     aria-label="Mobile Navigation"
                 >
                     <a href="galerie.html">Galerie</a>
-                    <a href="angebote.html">Angebote</a>
+                    <a href="angebote.html">Preisliste</a>
                     <a href="kontakt.html">Kontakt</a>
                     <a href="ueber-mich.html">Über mich</a>
+                    <a href="kontakt.html#termin" class="nav-termin">Termin</a>
                 </nav>
 
             </div>
@@ -132,6 +167,7 @@
                         fetchpriority="high"
                     >
 
+
                 </div>
 
                 <div class="home-welcome">
@@ -179,6 +215,11 @@
 
                     </div>
 
+                    <div class="home-actions">
+                        <a class="x-button" href="kontakt.html#termin">Termin anfragen</a>
+                        <a class="x-button x-button--light" href="galerie.html">Galerie ansehen</a>
+                    </div>
+
                 </div>
 
             </div>
@@ -199,8 +240,7 @@
                     </h2>
 
                     <p>
-                        Entdecke meine Arbeiten, informiere dich über meine
-                        Angebote oder erfahre mehr über mich und mein Studio.
+                        Entdecke meine Arbeiten, informiere dich über meine Preise oder erfahre mehr über mich und mein Studio.
                     </p>
 
                 </div>
@@ -237,7 +277,7 @@
                             Behandlungen
                         </span>
 
-                        <h3>Angebote</h3>
+                        <h3>Preisliste</h3>
 
                         <p>
                             Neusets, Auffüllen, Naturnagel und weitere
@@ -304,6 +344,18 @@
         </section>
 
     </main>
+
+
+    <footer class="x-footer">
+        <div class="container">
+            <span>© 2026 Nails by Amanda · Nageldesign im Homestudio in Haag SG</span>
+            <nav aria-label="Rechtliches">
+                <a href="kontakt.html#termin">Termin anfragen</a>
+                <a href="impressum.html">Impressum</a>
+                <a href="datenschutz.html">Datenschutz</a>
+            </nav>
+        </div>
+    </footer>
 
 </body>
 

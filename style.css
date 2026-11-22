@@ -14,9 +14,9 @@
     --text-soft: #6d625b;
     --muted: #91847a;
 
-    --accent: #a97942;
-    --accent-dark: #8e6233;
-    --accent-light: #ddc39d;
+    --accent: #6b5c50;
+    --accent-dark: #574a40;
+    --accent-light: #cfc3b6;
 
     --border: rgba(92, 72, 57, 0.12);
     --shadow-sm: 0 10px 28px rgba(54, 43, 35, 0.08);
@@ -162,7 +162,7 @@ select {
 .main-nav a:focus-visible {
     color: var(--text);
     background: rgba(255, 255, 255, 0.94);
-    border-color: rgba(160, 119, 71, 0.16);
+    border-color: rgba(107, 92, 80, 0.16);
     box-shadow: 0 10px 28px rgba(53, 42, 34, 0.11);
     transform: translateY(-2px);
     outline: none;
@@ -170,9 +170,9 @@ select {
 
 .main-nav a.active {
     color: #ffffff;
-    background: linear-gradient(135deg, #b88a51, #d2b080);
+    background: linear-gradient(135deg, #6b5c50, #857566);
     border-color: transparent;
-    box-shadow: 0 10px 26px rgba(111, 77, 41, 0.19);
+    box-shadow: 0 10px 26px rgba(60, 50, 43, 0.19);
 }
 
 .header-action {
@@ -381,7 +381,7 @@ select {
 
 .nav-dropdown-menu a.active {
     color: #ffffff;
-    background: linear-gradient(135deg, #aa7c45, #c99f6d);
+    background: linear-gradient(135deg, #6b5c50, #857566);
 }
 
 
@@ -564,7 +564,7 @@ select {
 }
 
 .home-link-number {
-    color: #b18a5b;
+    color: #6b5c50;
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -653,7 +653,7 @@ select {
     color: #ffffff;
     background: var(--accent);
     border-radius: 999px;
-    box-shadow: 0 11px 28px rgba(91, 62, 32, 0.2);
+    box-shadow: 0 11px 28px rgba(60, 50, 43, 0.2);
     font-size: 0.92rem;
     font-weight: 700;
     text-decoration: none;
@@ -669,7 +669,7 @@ select {
 .offers-booking-button:hover,
 .offers-booking-button:focus-visible {
     background: var(--accent-dark);
-    box-shadow: 0 15px 34px rgba(91, 62, 32, 0.25);
+    box-shadow: 0 15px 34px rgba(60, 50, 43, 0.25);
     transform: translateY(-2px);
     outline: none;
 }
@@ -864,7 +864,7 @@ select {
     place-items: center;
     width: 2.7rem;
     height: 2.7rem;
-    color: #9e7546;
+    color: #6b5c50;
     background: #f2e8dc;
     border-radius: 50%;
     font-size: 0.72rem;
@@ -911,7 +911,7 @@ select {
 }
 
 .offer-price-row strong {
-    color: #966b38;
+    color: #6b5c50;
     font-size: 0.95rem;
     font-weight: 700;
     text-align: right;
@@ -940,7 +940,7 @@ select {
 .offers-note {
     max-width: 760px;
     padding-left: 1.5rem;
-    border-left: 3px solid #bd8d53;
+    border-left: 3px solid #857566;
 }
 
 .offers-note h2 {
@@ -1215,7 +1215,7 @@ select {
     right: -5rem;
     width: 14rem;
     height: 14rem;
-    background: rgba(198, 153, 91, 0.12);
+    background: rgba(107, 92, 80, 0.12);
     border-radius: 50%;
 }
 
@@ -1318,7 +1318,7 @@ select {
 }
 
 .pricing-row strong {
-    color: #956b37;
+    color: #6b5c50;
     font-size: 0.98rem;
     font-weight: 700;
     text-align: right;
@@ -1331,7 +1331,7 @@ select {
     padding: 1.4rem 1.6rem;
     color: var(--text-soft);
     background: rgba(255, 255, 255, 0.78);
-    border-left: 4px solid #c69a5f;
+    border-left: 4px solid #857566;
     border-radius: 0 16px 16px 0;
     font-size: 0.95rem;
     line-height: 1.7;
@@ -1730,7 +1730,7 @@ select {
 
 .gallery-modern-label {
     margin: 0 0 1rem;
-    color: #a17645;
+    color: #6b5c50;
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.2em;
@@ -1884,9 +1884,9 @@ select {
     padding: 0.9rem 1.4rem;
 
     color: #ffffff;
-    background: #a87941;
+    background: #6b5c50;
     border-radius: 999px;
-    box-shadow: 0 11px 28px rgba(91, 62, 32, 0.2);
+    box-shadow: 0 11px 28px rgba(60, 50, 43, 0.2);
 
     font-size: 0.92rem;
     font-weight: 700;
@@ -1900,8 +1900,8 @@ select {
 
 .gallery-modern-button:hover,
 .gallery-modern-button:focus-visible {
-    background: #916332;
-    box-shadow: 0 15px 34px rgba(91, 62, 32, 0.25);
+    background: #574a40;
+    box-shadow: 0 15px 34px rgba(60, 50, 43, 0.25);
     transform: translateY(-2px);
     outline: none;
 }
@@ -2076,7 +2076,7 @@ select {
 
 .home-modern-label {
     margin: 0 0 0.8rem;
-    color: #a17645;
+    color: #6b5c50;
     font-size: 0.7rem;
     font-weight: 700;
     letter-spacing: 0.18em;
@@ -2127,7 +2127,7 @@ select {
 }
 
 .home-cover-content .home-modern-label {
-    color: #f1d6b1;
+    color: #f1e8db;
 }
 
 .home-cover-content h1 {
@@ -2198,13 +2198,13 @@ select {
 
 .home-button--gold {
     color: #ffffff;
-    background: #a87941;
-    box-shadow: 0 10px 26px rgba(91, 62, 32, 0.2);
+    background: #6b5c50;
+    box-shadow: 0 10px 26px rgba(60, 50, 43, 0.2);
 }
 
 .home-button--gold:hover,
 .home-button--gold:focus-visible {
-    background: #916332;
+    background: #574a40;
 }
 
 
@@ -2381,7 +2381,7 @@ select {
 .home-discover-category {
     display: block;
     margin-bottom: 0.5rem;
-    color: #a17645;
+    color: #6b5c50;
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.15em;
@@ -2412,7 +2412,7 @@ select {
     width: 2.5rem;
     height: 2.5rem;
     color: #ffffff;
-    background: #aa7c45;
+    background: #6b5c50;
     border-radius: 50%;
     transition:
         transform 0.2s ease,
@@ -2420,7 +2420,7 @@ select {
 }
 
 .home-discover-card:hover .home-discover-arrow {
-    background: #906332;
+    background: #574a40;
     transform: translateX(3px);
 }
 
@@ -2671,7 +2671,7 @@ select {
 
 .contact-modern-label {
     margin: 0 0 0.9rem;
-    color: #a17645;
+    color: #6b5c50;
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.2em;
@@ -2777,7 +2777,7 @@ select {
 }
 
 .contact-modern-card-label {
-    color: #a17645;
+    color: #6b5c50;
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.16em;
@@ -2805,7 +2805,7 @@ select {
     width: 2.6rem;
     height: 2.6rem;
     color: #ffffff;
-    background: #aa7c45;
+    background: #6b5c50;
     border-radius: 50%;
     transition:
         transform 0.2s ease,
@@ -2813,7 +2813,7 @@ select {
 }
 
 .contact-modern-card:hover .contact-modern-arrow {
-    background: #906332;
+    background: #574a40;
     transform: translateX(3px);
 }
 
@@ -2915,7 +2915,7 @@ select {
 }
 
 .contact-modern-fact span {
-    color: #9c7a55;
+    color: #7d6e62;
     font-size: 0.67rem;
     font-weight: 700;
     letter-spacing: 0.14em;
@@ -3032,7 +3032,7 @@ select {
 
 .contact-modern-label {
     margin: 0 0 0.9rem;
-    color: #a17645;
+    color: #6b5c50;
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.2em;
@@ -3138,7 +3138,7 @@ select {
 }
 
 .contact-modern-card-label {
-    color: #a17645;
+    color: #6b5c50;
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.16em;
@@ -3166,7 +3166,7 @@ select {
     width: 2.6rem;
     height: 2.6rem;
     color: #ffffff;
-    background: #aa7c45;
+    background: #6b5c50;
     border-radius: 50%;
     transition:
         transform 0.2s ease,
@@ -3174,7 +3174,7 @@ select {
 }
 
 .contact-modern-card:hover .contact-modern-arrow {
-    background: #906332;
+    background: #574a40;
     transform: translateX(3px);
 }
 
@@ -3276,7 +3276,7 @@ select {
 }
 
 .contact-modern-fact span {
-    color: #9c7a55;
+    color: #7d6e62;
     font-size: 0.67rem;
     font-weight: 700;
     letter-spacing: 0.14em;
