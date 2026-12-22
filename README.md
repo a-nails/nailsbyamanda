@@ -8,6 +8,6 @@
 
 **Bild entfernen:** Bild im Ordner öffnen, oben rechts **… → Delete file**, dann **Commit changes**.
 
-**Reihenfolge:** nach Dateiname, der höchste zuerst (13 vor 12 vor 11). Neue Bilder am besten `13-...`, `14-...` nennen.
+**Reihenfolge:** nach Dateiname, der höchste zuerst (21 vor 20 vor 19). Neue Bilder am besten `22-...`, `23-...` nennen.
 
 **Wichtig:** Handyfotos können den Aufnahmeort enthalten. Vor dem Hochladen den Standort entfernen, sonst ist die Adresse des Homestudios öffentlich sichtbar.
