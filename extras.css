@@ -737,3 +737,54 @@ fieldset.field {
 
 /* Das Hintergrundbild aus style.css gibt es nicht (404). Optisch bleibt alles gleich. */
 body { background-image: none; }
+
+/* ---------- Knopffarben: Babyblau = Termin, Dunkelbraun = alles andere ---------- */
+:root {
+    --x-blau: #bfdcee;
+    --x-blau-dunkel: #a9cee5;
+    --x-braun: #574a40;
+    --x-braun-dunkel: #43382f;
+}
+
+.x-button:not(.x-button--light),
+.insta-btn:not(.insta-btn--primary),
+.main-nav a.nav-termin,
+.nav-dropdown-menu a.nav-termin {
+    color: var(--x-ink);
+    background: var(--x-blau);
+}
+
+.x-button:not(.x-button--light):hover,
+.x-button:not(.x-button--light):focus-visible,
+.main-nav a.nav-termin:hover,
+.main-nav a.nav-termin:focus-visible,
+.nav-dropdown-menu a.nav-termin:hover,
+.nav-dropdown-menu a.nav-termin:focus-visible {
+    color: var(--x-ink);
+    background: var(--x-blau-dunkel);
+}
+
+.home-actions .x-button--light,
+.insta-more .x-button:not(.x-button--light) {
+    color: #ffffff;
+    background: var(--x-braun);
+}
+
+.home-actions .x-button--light:hover,
+.home-actions .x-button--light:focus-visible,
+.insta-more .x-button:not(.x-button--light):hover,
+.insta-more .x-button:not(.x-button--light):focus-visible {
+    color: #ffffff;
+    background: var(--x-braun-dunkel);
+}
+
+/* Instagram-Zeichen auf Braun weiss zeigen */
+.insta-more .x-button img { filter: brightness(0) invert(1); }
+
+/* Punkte: dunkelbraun mit hellblauem Zeichen */
+.home-discover-arrow,
+.contact-modern-arrow,
+.ablauf li::before {
+    color: var(--x-blau);
+    background: var(--x-braun);
+}
