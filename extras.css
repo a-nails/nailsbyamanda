@@ -689,6 +689,41 @@ fieldset.field {
     .insta-tile img { transition: none; }
 }
 
+/* ---------- Galerie: Bild gross ---------- */
+.galerie-gross {
+    margin: auto;
+    padding: 0;
+    border: 0;
+    max-width: 94vw;
+    max-height: 90vh;
+    background: transparent;
+    overflow: visible;
+}
+.galerie-gross img {
+    display: block;
+    max-width: 94vw;
+    max-height: 90vh;
+    border-radius: 8px;
+}
+.galerie-gross::backdrop { background: rgba(48, 42, 39, 0.85); }
+.galerie-gross button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--x-ink);
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* ---------- Preisliste: Garantie über Fremdarbeit ---------- */
+.offers-note + .offers-note { margin-top: 1.5rem; }
+
 /* ---------- Terminformular per WhatsApp ---------- */
 .form__hint {
     margin: 0;
